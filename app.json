@@ -16,6 +16,7 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.learnjapan.app",
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
@@ -25,6 +26,17 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-asset"
+    ],
+    "scheme": "learnjapan",
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "03ef4483-a2c9-4570-a56e-c2f09af35967"
+      }
     }
   }
 }
