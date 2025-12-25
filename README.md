@@ -78,11 +78,3 @@ A modern, interactive, and mobile-first application designed to help you master 
 ├── assets/             # Images, fonts, and icons
 └── ...
 ```
-
-## 🤝 Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-## 📄 License
-
-This project is licensed under the MIT License.
